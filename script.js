@@ -2,7 +2,7 @@
    RICO TECH SERVICES — Shared Site Script
    ========================================================= */
 
-const RICO_EMAIL = "info@ricotechservices.in";
+const RICO_EMAIL = "ricotechservices16@gmail.com";
 const RICO_PHONE_DISPLAY = "+91 82201 67530";
 const RICO_PHONE_TEL = "+918220167530";
 const RICO_WHATSAPP = "918220167530";
@@ -65,11 +65,22 @@ function footerHTML(){
         </a>
         <p>Coimbatore's dependable IT partner for clinics, schools, CA firms, retail and corporate offices — sales, support, security and infrastructure under one roof.</p>
         <div class="foot-social">
-          <a href="https://wa.me/${RICO_WHATSAPP}" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        </div>
+  <a href="https://wa.me/918220167530" aria-label="WhatsApp" target="_blank" rel="noopener">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="https://www.instagram.com/rico_tech_services_/" aria-label="Instagram" target="_blank" rel="noopener">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <a href="https://www.linkedin.com/in/rico-tech-services/" aria-label="LinkedIn" target="_blank" rel="noopener">
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=61578257421996" aria-label="Facebook" target="_blank" rel="noopener">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+</div>
       </div>
       <div>
         <h4>Quick Links</h4>
